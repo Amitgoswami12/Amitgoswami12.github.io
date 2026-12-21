@@ -161,7 +161,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
       <div>
         <h3>Full Stack Developer · CEOITBOX</h3>
         <ul>
-          <li>Built and customized enterprise <b>CRM, Delegation and FMS</b> modules with React.js, Node.js and REST APIs.</li>
+          <li>Develop and maintain enterprise products: <b>FMS (Flow Management System)</b>, CRM and Delegation, with React.js, TypeScript, Node.js, Express and MongoDB.</li>
           <li>Diagnosed production issues and tuned frontend and backend, contributing to a <b>~50% cut in page-load time</b>.</li>
           <li>Designed REST APIs, validated JSON data and optimized database queries for performance and reliability.</li>
           <li>Worked with QA, UI/UX and business teams to ship features, fix defects and support production deployments.</li>
@@ -183,6 +183,14 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
         <p>Three independent services, each with its own Next.js frontend and Express backend, run together with Docker Compose. <b>1)</b> Consulting booking with Stripe payments, Google Calendar and email confirmations. <b>2)</b> AI query assistant with OpenAI streaming (SSE) and multi-session chat. <b>3)</b> AI resume builder with LLM generation, a Tiptap rich-text editor and PostgreSQL.</p>
         <div class="chips"><span class="chip">Next.js</span><span class="chip">Express</span><span class="chip">OpenAI</span><span class="chip">SSE</span><span class="chip">Stripe</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
         <div class="go"><a href="https://github.com/Amitgoswami12/venture-builders-assessment" target="_blank" rel="noopener">Source code ↗</a></div>
+      </article>
+
+      <article class="card">
+        <div class="kind">AI · RAG</div>
+        <h3>DocMind: AI Document Assistant</h3>
+        <p>Chat with your PDFs and get streamed answers with page-level citations. RAG pipeline with chunking, embeddings and pgvector search, plus an agent loop with tool calling, JWT auth, rate limits, an eval script and CI.</p>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">OpenAI</span><span class="chip">pgvector</span><span class="chip">Drizzle</span><span class="chip">Docker</span></div>
+        <div class="go"><a href="https://github.com/Amitgoswami12/docmind" target="_blank" rel="noopener">Source code ↗</a></div>
       </article>
 
       <article class="card">
@@ -212,19 +220,18 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
 
     <h3 class="sub">Products I've worked on at CEOITBOX</h3>
     <div class="grid">
+      <article class="card feature">
+        <div class="kind">Main product · Workflow automation + AI</div>
+        <h3>FMS: Flow Management System</h3>
+        <p>Multi-tenant no-code platform where organisations design business processes as visual flow graphs (form, condition, message and approval stages) and track every entry through them, with roles, audit logs and version history. I built the <b>AI Reports</b> feature, where an LLM (Claude API) turns a plain-language question into a structured report and the server computes the charts and KPIs. I also built real-time recalculation of calculated fields and lookups, optimized page loading and formula evaluation, and fixed critical flow-builder and data bugs on live client flows.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">React Flow</span><span class="chip">Node</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">Redis</span><span class="chip">Socket.io</span><span class="chip">LLM APIs</span></div>
+      </article>
       <article class="card">
         <div class="kind">Web App</div>
         <h3>CBX Notes</h3>
         <p>Enterprise note platform with reminders, tasks, labels and team collaboration. Integrated REST APIs and improved UI responsiveness.</p>
         <div class="chips"><span class="chip">React</span><span class="chip">Node</span><span class="chip">MongoDB</span></div>
         <div class="go"><a href="https://notes.ceoitbox.com" target="_blank" rel="noopener">Live site ↗</a></div>
-      </article>
-      <article class="card">
-        <div class="kind">Web App</div>
-        <h3>CBX Tree</h3>
-        <p>Digital business card platform with business profiles, QR-code sharing and a responsive UI, backed by profile-data APIs.</p>
-        <div class="chips"><span class="chip">React</span><span class="chip">Node</span><span class="chip">MongoDB</span></div>
-        <div class="go"><a href="https://cbxtree.in" target="_blank" rel="noopener">Live site ↗</a></div>
       </article>
       <article class="card">
         <div class="kind">Chrome Extension</div>
@@ -238,15 +245,9 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
     <h3 class="sub">AI features in development <span class="badge">design stage</span></h3>
     <div class="grid">
       <article class="card">
-        <div class="kind">RAG</div>
-        <h3>AI Knowledge Assistant</h3>
-        <p>Document Q&amp;A chatbot pipeline: ingestion, chunking, embeddings, semantic retrieval and grounded answers with source references.</p>
-        <div class="chips"><span class="chip">LLM APIs</span><span class="chip">Embeddings</span><span class="chip">Vector DB</span></div>
-      </article>
-      <article class="card">
         <div class="kind">LLM Workflows</div>
-        <h3>CBX Notes AI · Tree AI · Start AI</h3>
-        <p>AI assistants for the CBX products: note summarization and task extraction, generated business bios, and natural-language commands in the browser extension.</p>
+        <h3>CBX Notes AI · Start AI</h3>
+        <p>AI assistants for the CBX products: note summarization and task extraction, and natural-language commands in the browser extension.</p>
         <div class="chips"><span class="chip">LLM APIs</span><span class="chip">Prompt design</span><span class="chip">Structured output</span></div>
       </article>
     </div>
